@@ -27,13 +27,16 @@ dnf install -y \
     cargo
     
 git clone https://github.com/1Naim/niri-focused-booster.git
-cd niri-focused-booster
+pushd niri-focused-booster
 cargo fetch --locked --target "$(rustc --print host-tuple)"
 cargo build --release --frozen
 cargo install --path .
+popd
 
 dnf remove -y \
     rust \
     cargo
+
+rm -rf ./niri-focused-booster
 
 
