@@ -21,4 +21,15 @@ dnf config-manager enable \
 dnf install -y \
     waydroid-nvidia
 
+# builds and installs niri-focused-booster
+dnf install -y \
+    rust \
+    cargo
+git clone https://github.com/1Naim/niri-focused-booster.git
+cd niri-focused-booster
+cargo fetch --locked --target "$(rustc --print host-tuple)"
+cargo build --release --frozen
+cargo install --path .
+
+
 
