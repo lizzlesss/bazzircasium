@@ -34,6 +34,8 @@ IMAGE_NAME="SKIP_PACKAGE_INSTALL" \
     MULTILIB=1 \
     /tmp/rpms/nvidia/ublue-os/nvidia-install.sh
 
+systemctl disable nvidia-persistenced.service
+
 dnf5 versionlock add kernel kernel-core kernel-modules kernel-modules-core kernel-modules-extra
 
 QUALIFIED_KERNEL="$(rpm -qa | grep -P 'kernel-(|'"${KERNEL_FLAVOR:-ogc}"'-)(\d+\.\d+\.\d+)' | sed -E 's/kernel-(|'"${KERNEL_FLAVOR:-ogc}"'-)//' | head -n 1)"
