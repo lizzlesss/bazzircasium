@@ -32,7 +32,7 @@ dnf copr enable -y duxlabs/dux-repo
 
 echo "priority=1" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:yalter:niri-git.repo
 echo "priority=1" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:duxlabs:dms-git.repo
-echo "priority=1" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:duxlabs:dux-labs.repo
+echo "priority=1" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:duxlabs:dux-repo.repo
 
 dnf install -y \
     --enablerepo="copr:copr.fedorainfracloud.org:yalter:niri-git" \
