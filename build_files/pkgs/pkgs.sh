@@ -12,7 +12,6 @@ dnf install -y \
     android-tools \
     btrfs-assistant \
     dmemcg-booster \
-    gamescope \
     mangohud \
     scx-scheds-nightly \
     scx-tools \
@@ -23,6 +22,8 @@ dnf config-manager enable \
     terra-extras
 
 dnf install -y \
+    terra-gamescope \
+    terra-mangohud \
     waydroid-nvidia
 
 # copr
