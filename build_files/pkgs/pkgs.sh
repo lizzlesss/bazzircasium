@@ -12,7 +12,6 @@ dnf install -y \
     android-tools \
     btrfs-assistant \
     dmemcg-booster \
-    mangohud \
     scx-scheds-nightly \
     scx-tools \
     steam \
