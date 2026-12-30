@@ -42,11 +42,11 @@ dnf install -y \
     swaybg
 
 dnf upgrade -y \
-    --enablerepo="copr:copr.fedorainfracloud.org:avengemedia:dms-git" \
+    --enablerepo="copr:copr.fedorainfracloud.org:duxlabs:dms-git" \
     --allowerasing \
     dms
 
 dnf install -y \
-    --enablerepo="copr:copr.fedorainfracloud.org:avengemedia:danklinux" \
+    --enablerepo="copr:copr.fedorainfracloud.org:duxlabs:dux-repo" \
     --allowerasing \
     dux-greeter-git
